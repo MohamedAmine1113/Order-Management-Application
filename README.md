@@ -32,35 +32,35 @@ Die Anwendung verbindet grafische Benutzeroberflächen mit Geschäftslogik und e
 
 ## Screenshots und Datenbankmodell
 
-Die folgenden Abbildungen dokumentieren die französischsprachige Benutzeroberfläche und das Datenbankmodell.
+Die folgenden Abbildungen dokumentieren die französischsprachige Benutzeroberfläche und das Datenbankmodell. Durch Anklicken lässt sich die jeweilige Abbildung in Originalgröße öffnen.
 
 ### Anmeldung
 
-![Anmeldung](ScreenShots/Gestion%20des%20commandes%20%E2%80%93%20Login%20Dashboard.png)
+<a href="ScreenShots/Gestion%20des%20commandes%20%E2%80%93%20Login%20Dashboard.png"><img src="ScreenShots/Gestion%20des%20commandes%20%E2%80%93%20Login%20Dashboard.png" alt="Anmeldung" width="480"></a>
 
 ### Dashboard und Kennzahlen
 
-![Dashboard und Kennzahlen](ScreenShots/French%20Dashboard%20UI%20with%20KPI%20Cards-1.png)
+<a href="ScreenShots/French%20Dashboard%20UI%20with%20KPI%20Cards-1.png"><img src="ScreenShots/French%20Dashboard%20UI%20with%20KPI%20Cards-1.png" alt="Dashboard und Kennzahlen" width="480"></a>
 
 ### Kundenverwaltung
 
-![Kundenverwaltung](ScreenShots/Liste%20des%20clients%20moderne%20en%20fran%C3%A7ais-2.png)
+<a href="ScreenShots/Liste%20des%20clients%20moderne%20en%20fran%C3%A7ais-2.png"><img src="ScreenShots/Liste%20des%20clients%20moderne%20en%20fran%C3%A7ais-2.png" alt="Kundenverwaltung" width="480"></a>
 
 ### Produktverwaltung
 
-![Produktverwaltung](ScreenShots/Interface%20de%20gestion%20des%20produits%F1%B9%9A%8App-3.png)
+<a href="ScreenShots/Interface%20de%20gestion%20des%20produits%F1%B9%9A%8App-3.png"><img src="ScreenShots/Interface%20de%20gestion%20des%20produits%F1%B9%9A%8App-3.png" alt="Produktverwaltung" width="480"></a>
 
 ### Auftragsverwaltung
 
-![Auftragsverwaltung](ScreenShots/French%20Order%20Management%20Dashboard-4.png)
+<a href="ScreenShots/French%20Order%20Management%20Dashboard-4.png"><img src="ScreenShots/French%20Order%20Management%20Dashboard-4.png" alt="Auftragsverwaltung" width="480"></a>
 
 ### Benutzerprofil
 
-![Benutzerprofil](ScreenShots/Info%20Utilisateur%20Profile%20Dashboard-5.png)
+<a href="ScreenShots/Info%20Utilisateur%20Profile%20Dashboard-5.png"><img src="ScreenShots/Info%20Utilisateur%20Profile%20Dashboard-5.png" alt="Benutzerprofil" width="480"></a>
 
 ### Datenbankmodell (ER-Diagramm)
 
-![Datenbankmodell (ER-Diagramm)](ScreenShots/ER%20Database%20Relationship%20Diagram.png)
+<a href="ScreenShots/ER%20Database%20Relationship%20Diagram.png"><img src="ScreenShots/ER%20Database%20Relationship%20Diagram.png" alt="Datenbankmodell (ER-Diagramm)" width="600"></a>
 
 ## Datenbankstruktur und SQL-Code
 
