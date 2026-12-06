@@ -62,6 +62,31 @@ Die folgenden Abbildungen dokumentieren die französischsprachige Benutzeroberfl
 
 ![Datenbankmodell (ER-Diagramm)](ScreenShots/ER%20Database%20Relationship%20Diagram.png)
 
+## Datenbankstruktur und SQL-Code
+
+Das ursprüngliche Datenbankschema ist unter [Database/schema.sql](Database/schema.sql) verfügbar. Es handelt sich um einen am 03.06.2024 von WinDev generierten SQL-Export für Microsoft Access, nicht um ein direkt getestetes HFSQL-Installationsskript.
+
+### Tabellen
+
+| Tabelle | Bedeutung |
+| --- | --- |
+| CLIENT | Kunden |
+| COMMANDE | Aufträge |
+| Ligne_des_commandes | Auftragspositionen |
+| PRODUIT | Produkte und Lagerbestand |
+| UTILISATEUR | Benutzer |
+| Livreur | Lieferpersonal |
+
+Das Schema enthält sechs Tabellen und sieben Fremdschlüsselbeziehungen sowie Indizes und Eindeutigkeitsbedingungen.
+
+### Beispiel einer Fremdschlüsselbeziehung
+
+```sql
+ALTER TABLE [COMMANDE] ADD FOREIGN KEY ([ID_CLIENT]) REFERENCES [CLIENT] ([ID_CLIENT]);
+```
+
+Diese Beziehung verknüpft Aufträge mit Kunden. Die veröffentlichte Datei enthält ausschließlich die Datenbankdefinition, keine Kundendatensätze oder Passwortwerte. Für einen produktiven Einsatz sollten unter anderem Passwort-Hashing, geeignete Dezimaltypen für Geldbeträge und die Kompatibilität der Schlüsseltypen geprüft werden.
+
 ## Ausführung
 
 Für die Bearbeitung des ursprünglichen Projekts wird WinDev 25 mit HFSQL benötigt. Eine öffentlich ausführbare Version sowie eine vollständige Installationsanleitung werden derzeit nicht bereitgestellt. Dieses Repository dient zunächst der Projektdokumentation.
