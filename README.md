@@ -87,6 +87,18 @@ ALTER TABLE [COMMANDE] ADD FOREIGN KEY ([ID_CLIENT]) REFERENCES [CLIENT] ([ID_CL
 
 Diese Beziehung verknüpft Aufträge mit Kunden. Die veröffentlichte Datei enthält ausschließlich die Datenbankdefinition, keine Kundendatensätze oder Passwortwerte. Für einen produktiven Einsatz sollten unter anderem Passwort-Hashing, geeignete Dezimaltypen für Geldbeträge und die Kompatibilität der Schlüsseltypen geprüft werden.
 
+## WLanguage-Codebeispiele
+
+Die folgenden Originalausschnitte dokumentieren die Anwendungslogik in WinDev 25. Die französischen Bezeichner und Kommentare bleiben erhalten; die Funktionsbeschreibungen und Hinweise zur Weiterentwicklung sind auf Deutsch.
+
+| Codebeispiel | Inhalt |
+| --- | --- |
+| [Auftrag speichern](Code-Examples/save-order.md) | Validierung, Duplikatprüfung, Mehrwertsteuer, Zahlungsart und HFSQL-Datenspeicherung |
+| [Auftragsposition hinzufügen](Code-Examples/add-order-item.md) | Produkt- und Mengenprüfung, Preisberechnung, Lagerbestandsänderung |
+| [Auftragsposition entfernen](Code-Examples/remove-order-item.md) | Bestätigungsdialog, Bestandsrückbuchung und Tabellenoperationen |
+
+Die Ausschnitte sind nicht eigenständig ausführbar und wurden nicht zur Laufzeit getestet. Die jeweiligen Dokumente enthalten auch mögliche Verbesserungen für Fehlerbehandlung, Transaktionen und Datenintegrität.
+
 ## Ausführung
 
 Für die Bearbeitung des ursprünglichen Projekts wird WinDev 25 mit HFSQL benötigt. Eine öffentlich ausführbare Version sowie eine vollständige Installationsanleitung werden derzeit nicht bereitgestellt. Dieses Repository dient zunächst der Projektdokumentation.
