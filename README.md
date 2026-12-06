@@ -32,7 +32,35 @@ Die Anwendung verbindet grafische Benutzeroberflächen mit Geschäftslogik und e
 
 ## Screenshots und Datenbankmodell
 
-Die visuelle Dokumentation der Anwendung, einschließlich Dashboard, Verwaltungsoberflächen und ER-Diagramm, wird nach dem Upload der Screenshots hier ergänzt.
+Die folgenden Abbildungen dokumentieren die französischsprachige Benutzeroberfläche und das Datenbankmodell.
+
+### Anmeldung
+
+![Anmeldung](ScreenShots/Gestion%20des%20commandes%20%E2%80%93%20Login%20Dashboard.png)
+
+### Dashboard und Kennzahlen
+
+![Dashboard und Kennzahlen](ScreenShots/French%20Dashboard%20UI%20with%20KPI%20Cards-1.png)
+
+### Kundenverwaltung
+
+![Kundenverwaltung](ScreenShots/Liste%20des%20clients%20moderne%20en%20fran%C3%A7ais-2.png)
+
+### Produktverwaltung
+
+![Produktverwaltung](ScreenShots/Interface%20de%20gestion%20des%20produits%F1%B9%9A%8App-3.png)
+
+### Auftragsverwaltung
+
+![Auftragsverwaltung](ScreenShots/French%20Order%20Management%20Dashboard-4.png)
+
+### Benutzerprofil
+
+![Benutzerprofil](ScreenShots/Info%20Utilisateur%20Profile%20Dashboard-5.png)
+
+### Datenbankmodell (ER-Diagramm)
+
+![Datenbankmodell (ER-Diagramm)](ScreenShots/ER%20Database%20Relationship%20Diagram.png)
 
 ## Ausführung
 
